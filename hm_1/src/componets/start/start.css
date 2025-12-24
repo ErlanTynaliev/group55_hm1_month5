@@ -1,0 +1,39 @@
+body {
+  display: flex;
+  justify-content: center;
+}
+.card {
+  width: 300px;
+  height: 450px;
+  background: grey;
+  color: #ffffff;
+  border-radius: 12px;
+  text-align: center;
+  font-family: "Arial", sans-serif;
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.card img {
+  width: 80%; 
+  height: 60%;
+  object-fit: cover;
+  margin: 0 auto; 
+  border-radius: 8px;
+}
+
+.card h1 {
+  font-size: 1.4rem;
+  margin: 15px 0 5px 0;
+}
+
+.card p {
+  font-size: 1rem;
+  margin: 0 10px 10px 10px;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
